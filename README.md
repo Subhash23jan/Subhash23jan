@@ -17,6 +17,14 @@ PID   PROJECT              STATUS      NOTE
 ```
 
 ```console
+subhash@dev:~$ ls ~/lab        # things I build to understand, not to ship
+custom-hash-fn/    # wrote my own hash function to see what makes one good (or bad)
+llm-slm/           # learning how LLMs & small LMs work under the hood
+local-models/      # running models on my own machine, testing what small ones can do
+cp/                # competitive programming — still solving problems for fun
+```
+
+```console
 subhash@dev:~$ cat ~/.product-notes
 # things I try to stick to (still learning most of them)
 - start from the user's problem, not the tech I want to use
@@ -32,7 +40,7 @@ languages : [java, c++, node.js, python]
 transport : [kafka, grpc, rest, redis]
 storage   : [postgresql, mongodb, mysql]
 infra     : [docker, kubernetes, aws, linux]
-into      : [distributed systems, event-driven arch, async workflows]
+into      : [distributed systems, event-driven arch, async workflows, llms, local models, cp]
 ```
 
 ```console
