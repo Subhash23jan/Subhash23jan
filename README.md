@@ -1,6 +1,6 @@
 <p align="center">
   <img src="./assets/terminal.svg" width="100%"
-       alt="Terminal: Subhash, MTS @ NetApp (ex Instawork, Xflowpay). Building random-picker.app (~3k users) and skiplogin.com. Lab: custom hash function, LLMs/SLMs, local models, competitive programming. LeetCode Knight, 2010+. Wants to work at fast-paced companies with small teams and high ownership. Stack: Java, C++, Node.js, Python, Kafka, gRPC, Redis, Postgres, Kubernetes, AWS."/>
+       alt="Terminal: Subhash, MTS @ NetApp (ex Instawork, Xflowpay). Building random-picker.app (~1k users/month, mostly Singapore then US) and skiplogin.com (~1k users, still building). Lab: custom hash function, LLMs/SLMs, local models, competitive programming. LeetCode Knight, 2010+. Wants to work at fast-paced companies with small teams and high ownership. Stack: Java, C++, Node.js, Python, Kafka, gRPC, Redis, Postgres, Kubernetes, AWS."/>
 </p>
 
 <p align="center">

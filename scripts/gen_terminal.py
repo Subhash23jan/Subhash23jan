@@ -17,8 +17,8 @@ SESSION = [
     ]),
     ("ps aux | grep side-project", [
         [("d", "PID  PROJECT             STATUS    NOTE")],
-        [("o", "101  "), ("y", "random-picker.app"), ("o", "   "), ("g", "running "), ("o", "  ~3k users. small tool, people actually use it")],
-        [("o", "102  "), ("y", "skiplogin.com"), ("o", "       "), ("h", "building"), ("o", "  shipping, not announcing")],
+        [("o", "101  "), ("y", "random-picker.app"), ("o", "   "), ("g", "running "), ("o", "  ~1k users/month, mostly Singapore, then US")],
+        [("o", "102  "), ("y", "skiplogin.com"), ("o", "       "), ("h", "building"), ("o", "  ~1k users, still building")],
     ]),
     ("ls ~/lab", [
         [("y", "custom-hash-fn/"), ("d", "   # wrote my own hash function to see what makes one good (or bad)")],
@@ -35,7 +35,7 @@ SESSION = [
         [("d", "# things I try to stick to (still learning most of them)")],
         [("o", "- start from the user's problem, not the tech I want to use")],
         [("o", "- ship the smallest useful version, then listen")],
-        [("o", "- usage > likes. 3k users taught me more than any README")],
+        [("o", "- usage > likes. real users taught me more than any README")],
         [("o", "- boring tech in prod, fun tech on weekends")],
         [("o", "- design for failure: retries, timeouts, idempotency")],
     ]),
@@ -58,10 +58,10 @@ SESSION = [
 PROMPT = "subhash@dev:~$ "
 W, PAD, TOP, LH, GAP = 900, 20, 58, 21, 8
 CW = 8.45                 # approx monospace char width at 14px
-TYPE = 0.045              # seconds per typed char
-OUT = 0.07                # seconds between output lines
-PAUSE = 0.45              # pause after output before next command
-HOLD = 6.0                # seconds the finished screen stays before the loop restarts
+TYPE = 0.09               # seconds per typed char
+OUT = 0.14                # seconds between output lines
+PAUSE = 0.9               # pause after output before next command
+HOLD = 120.0               # seconds the finished screen stays before the loop restarts
 
 y, t = TOP, 0.4
 body, clips, anims = [], [], []  # anims: (id, kind, start, typed_dur, chars, w0, w1)
@@ -78,7 +78,7 @@ for i, (cmd, outs) in enumerate(SESSION):
         f'<text x="{PAD}" y="{y}" clip-path="url(#c{i})" id="p{i}" class="ln">'
         f'<tspan class="g">subhash@dev</tspan><tspan class="d">:</tspan><tspan class="h">~</tspan>'
         f'<tspan class="d">$ </tspan><tspan class="c">{escape(cmd)}</tspan></text>')
-    t += dur + 0.25
+    t += dur + 0.5
     for segs in outs:
         y += LH
         spans = "".join(f'<tspan class="{c}">{escape(s)}</tspan>' for c, s in segs)
