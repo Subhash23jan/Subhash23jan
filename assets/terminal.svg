@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="931" viewBox="0 0 900 931">
+<style>
+text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace; white-space: pre; }
+.c { fill: #e6edf3; } .o { fill: #8b949e; } .h { fill: #58a6ff; } .g { fill: #3fb950; }
+.y { fill: #d29922; } .d { fill: #6e7681; } .m { fill: #bc8cff; }
+.ln { opacity: 0; }
+.cur { animation: blink 1s step-end infinite; }
+@keyframes kr0{0%,1.834%{width:127px;animation-timing-function:steps(6,end)}3.072%,100%{width:207px}}#r0{animation:kr0 21.81s linear infinite}
+@keyframes kp0{0%,1.834%{opacity:0}1.880%,99%{opacity:1}100%{opacity:0}}#p0{animation:kp0 21.81s linear infinite}
+@keyframes ko2{0%,4.218%{opacity:0}4.264%,99%{opacity:1}100%{opacity:0}}#o2{animation:ko2 21.81s linear infinite}
+@keyframes kr1{0%,6.602%{width:127px;animation-timing-function:steps(34,end)}13.618%,100%{width:444px}}#r1{animation:kr1 21.81s linear infinite}
+@keyframes kp1{0%,6.602%{opacity:0}6.648%,99%{opacity:1}100%{opacity:0}}#p1{animation:kp1 21.81s linear infinite}
+@keyframes ko5{0%,14.764%{opacity:0}14.810%,99%{opacity:1}100%{opacity:0}}#o5{animation:ko5 21.81s linear infinite}
+@keyframes ko6{0%,15.085%{opacity:0}15.131%,99%{opacity:1}100%{opacity:0}}#o6{animation:ko6 21.81s linear infinite}
+@keyframes ko7{0%,15.406%{opacity:0}15.452%,99%{opacity:1}100%{opacity:0}}#o7{animation:ko7 21.81s linear infinite}
+@keyframes kr2{0%,17.790%{width:127px;animation-timing-function:steps(26,end)}23.155%,100%{width:376px}}#r2{animation:kr2 21.81s linear infinite}
+@keyframes kp2{0%,17.790%{opacity:0}17.836%,99%{opacity:1}100%{opacity:0}}#p2{animation:kp2 21.81s linear infinite}
+@keyframes ko10{0%,24.301%{opacity:0}24.347%,99%{opacity:1}100%{opacity:0}}#o10{animation:ko10 21.81s linear infinite}
+@keyframes ko11{0%,24.622%{opacity:0}24.668%,99%{opacity:1}100%{opacity:0}}#o11{animation:ko11 21.81s linear infinite}
+@keyframes ko12{0%,24.943%{opacity:0}24.989%,99%{opacity:1}100%{opacity:0}}#o12{animation:ko12 21.81s linear infinite}
+@keyframes kr3{0%,27.327%{width:127px;animation-timing-function:steps(8,end)}28.978%,100%{width:224px}}#r3{animation:kr3 21.81s linear infinite}
+@keyframes kp3{0%,27.327%{opacity:0}27.373%,99%{opacity:1}100%{opacity:0}}#p3{animation:kp3 21.81s linear infinite}
+@keyframes ko15{0%,30.124%{opacity:0}30.170%,99%{opacity:1}100%{opacity:0}}#o15{animation:ko15 21.81s linear infinite}
+@keyframes ko16{0%,30.445%{opacity:0}30.491%,99%{opacity:1}100%{opacity:0}}#o16{animation:ko16 21.81s linear infinite}
+@keyframes ko17{0%,30.766%{opacity:0}30.812%,99%{opacity:1}100%{opacity:0}}#o17{animation:ko17 21.81s linear infinite}
+@keyframes ko18{0%,31.087%{opacity:0}31.133%,99%{opacity:1}100%{opacity:0}}#o18{animation:ko18 21.81s linear infinite}
+@keyframes kr4{0%,33.471%{width:127px;animation-timing-function:steps(16,end)}36.772%,100%{width:292px}}#r4{animation:kr4 21.81s linear infinite}
+@keyframes kp4{0%,33.471%{opacity:0}33.517%,99%{opacity:1}100%{opacity:0}}#p4{animation:kp4 21.81s linear infinite}
+@keyframes ko21{0%,37.918%{opacity:0}37.964%,99%{opacity:1}100%{opacity:0}}#o21{animation:ko21 21.81s linear infinite}
+@keyframes ko22{0%,38.239%{opacity:0}38.285%,99%{opacity:1}100%{opacity:0}}#o22{animation:ko22 21.81s linear infinite}
+@keyframes ko23{0%,38.560%{opacity:0}38.606%,99%{opacity:1}100%{opacity:0}}#o23{animation:ko23 21.81s linear infinite}
+@keyframes kr5{0%,40.945%{width:127px;animation-timing-function:steps(20,end)}45.071%,100%{width:326px}}#r5{animation:kr5 21.81s linear infinite}
+@keyframes kp5{0%,40.945%{opacity:0}40.990%,99%{opacity:1}100%{opacity:0}}#p5{animation:kp5 21.81s linear infinite}
+@keyframes ko26{0%,46.217%{opacity:0}46.263%,99%{opacity:1}100%{opacity:0}}#o26{animation:ko26 21.81s linear infinite}
+@keyframes ko27{0%,46.538%{opacity:0}46.584%,99%{opacity:1}100%{opacity:0}}#o27{animation:ko27 21.81s linear infinite}
+@keyframes ko28{0%,46.859%{opacity:0}46.905%,99%{opacity:1}100%{opacity:0}}#o28{animation:ko28 21.81s linear infinite}
+@keyframes ko29{0%,47.180%{opacity:0}47.226%,99%{opacity:1}100%{opacity:0}}#o29{animation:ko29 21.81s linear infinite}
+@keyframes ko30{0%,47.501%{opacity:0}47.547%,99%{opacity:1}100%{opacity:0}}#o30{animation:ko30 21.81s linear infinite}
+@keyframes ko31{0%,47.822%{opacity:0}47.868%,99%{opacity:1}100%{opacity:0}}#o31{animation:ko31 21.81s linear infinite}
+@keyframes kr6{0%,50.206%{width:127px;animation-timing-function:steps(13,end)}52.866%,100%{width:267px}}#r6{animation:kr6 21.81s linear infinite}
+@keyframes kp6{0%,50.206%{opacity:0}50.252%,99%{opacity:1}100%{opacity:0}}#p6{animation:kp6 21.81s linear infinite}
+@keyframes ko34{0%,54.012%{opacity:0}54.058%,99%{opacity:1}100%{opacity:0}}#o34{animation:ko34 21.81s linear infinite}
+@keyframes ko35{0%,54.333%{opacity:0}54.379%,99%{opacity:1}100%{opacity:0}}#o35{animation:ko35 21.81s linear infinite}
+@keyframes ko36{0%,54.654%{opacity:0}54.700%,99%{opacity:1}100%{opacity:0}}#o36{animation:ko36 21.81s linear infinite}
+@keyframes ko37{0%,54.975%{opacity:0}55.021%,99%{opacity:1}100%{opacity:0}}#o37{animation:ko37 21.81s linear infinite}
+@keyframes kr7{0%,57.359%{width:127px;animation-timing-function:steps(20,end)}61.486%,100%{width:326px}}#r7{animation:kr7 21.81s linear infinite}
+@keyframes kp7{0%,57.359%{opacity:0}57.405%,99%{opacity:1}100%{opacity:0}}#p7{animation:kp7 21.81s linear infinite}
+@keyframes ko40{0%,62.632%{opacity:0}62.678%,99%{opacity:1}100%{opacity:0}}#o40{animation:ko40 21.81s linear infinite}
+@keyframes ko41{0%,62.953%{opacity:0}62.999%,99%{opacity:1}100%{opacity:0}}#o41{animation:ko41 21.81s linear infinite}
+@keyframes ko42{0%,63.274%{opacity:0}63.320%,99%{opacity:1}100%{opacity:0}}#o42{animation:ko42 21.81s linear infinite}
+@keyframes kr8{0%,65.658%{width:127px;animation-timing-function:steps(16,end)}68.959%,100%{width:292px}}#r8{animation:kr8 21.81s linear infinite}
+@keyframes kp8{0%,65.658%{opacity:0}65.704%,99%{opacity:1}100%{opacity:0}}#p8{animation:kp8 21.81s linear infinite}
+@keyframes ko45{0%,70.105%{opacity:0}70.151%,99%{opacity:1}100%{opacity:0}}#o45{animation:ko45 21.81s linear infinite}
+@keyframes kfin{0%,72.490%{opacity:0}72.536%,99%{opacity:1}100%{opacity:0}}#fin{animation:kfin 21.81s linear infinite}
+@keyframes blink { 50% { opacity: 0; } }
+</style>
+<rect width="900" height="931" rx="10" fill="#0d1117"/>
+<path d="M0 10a10 10 0 0 1 10-10h880a10 10 0 0 1 10 10v24h-900z" fill="#161b22"/>
+<circle cx="22" cy="17" r="6" fill="#ff5f56"/><circle cx="42" cy="17" r="6" fill="#ffbd2e"/><circle cx="62" cy="17" r="6" fill="#27c93f"/>
+<text x="450" y="22" text-anchor="middle" class="d" style="font-size:13px">subhash@dev: ~ — zsh</text>
+<defs>
+<clipPath id="c0"><rect x="20" y="42" height="23" width="207" id="r0"/></clipPath>
+<clipPath id="c1"><rect x="20" y="92" height="23" width="444" id="r1"/></clipPath>
+<clipPath id="c2"><rect x="20" y="184" height="23" width="376" id="r2"/></clipPath>
+<clipPath id="c3"><rect x="20" y="276" height="23" width="224" id="r3"/></clipPath>
+<clipPath id="c4"><rect x="20" y="389" height="23" width="292" id="r4"/></clipPath>
+<clipPath id="c5"><rect x="20" y="481" height="23" width="326" id="r5"/></clipPath>
+<clipPath id="c6"><rect x="20" y="636" height="23" width="267" id="r6"/></clipPath>
+<clipPath id="c7"><rect x="20" y="749" height="23" width="326" id="r7"/></clipPath>
+<clipPath id="c8"><rect x="20" y="841" height="23" width="292" id="r8"/></clipPath>
+</defs>
+<text x="20" y="58" clip-path="url(#c0)" id="p0" class="ln"><tspan class="g">subhash@dev</tspan><tspan class="d">:</tspan><tspan class="h">~</tspan><tspan class="d">$ </tspan><tspan class="c">whoami</tspan></text>
+<text x="20" y="79" id="o2" class="ln"><tspan class="o">Subhash · MTS @ </tspan><tspan class="h">NetApp</tspan><tspan class="o"> · backend + distributed systems</tspan></text>
+<text x="20" y="108" clip-path="url(#c1)" id="p1" class="ln"><tspan class="g">subhash@dev</tspan><tspan class="d">:</tspan><tspan class="h">~</tspan><tspan class="d">$ </tspan><tspan class="c">git log --oneline --reverse career</tspan></text>
+<text x="20" y="129" id="o5" class="ln"><tspan class="y">3c9a0f2</tspan><tspan class="o"> init: joined Instawork</tspan></text>
+<text x="20" y="150" id="o6" class="ln"><tspan class="y">7b2e4d1</tspan><tspan class="o"> feat: moved to Xflowpay</tspan></text>
+<text x="20" y="171" id="o7" class="ln"><tspan class="y">a1f3c9e</tspan><tspan class="o"> feat: MTS @ NetApp </tspan><tspan class="g">(HEAD -&gt; main)</tspan></text>
+<text x="20" y="200" clip-path="url(#c2)" id="p2" class="ln"><tspan class="g">subhash@dev</tspan><tspan class="d">:</tspan><tspan class="h">~</tspan><tspan class="d">$ </tspan><tspan class="c">ps aux | grep side-project</tspan></text>
+<text x="20" y="221" id="o10" class="ln"><tspan class="d">PID  PROJECT             STATUS    NOTE</tspan></text>
+<text x="20" y="242" id="o11" class="ln"><tspan class="o">101  </tspan><tspan class="y">random-picker.app</tspan><tspan class="o">   </tspan><tspan class="g">running </tspan><tspan class="o">  ~3k users. small tool, people actually use it</tspan></text>
+<text x="20" y="263" id="o12" class="ln"><tspan class="o">102  </tspan><tspan class="y">skiplogin.com</tspan><tspan class="o">       </tspan><tspan class="h">building</tspan><tspan class="o">  shipping, not announcing</tspan></text>
+<text x="20" y="292" clip-path="url(#c3)" id="p3" class="ln"><tspan class="g">subhash@dev</tspan><tspan class="d">:</tspan><tspan class="h">~</tspan><tspan class="d">$ </tspan><tspan class="c">ls ~/lab</tspan></text>
+<text x="20" y="313" id="o15" class="ln"><tspan class="y">custom-hash-fn/</tspan><tspan class="d">   # wrote my own hash function to see what makes one good (or bad)</tspan></text>
+<text x="20" y="334" id="o16" class="ln"><tspan class="y">llm-slm/</tspan><tspan class="d">          # learning how LLMs &amp; small LMs work under the hood</tspan></text>
+<text x="20" y="355" id="o17" class="ln"><tspan class="y">local-models/</tspan><tspan class="d">     # running models on my own machine, seeing what small ones can do</tspan></text>
+<text x="20" y="376" id="o18" class="ln"><tspan class="y">cp/</tspan><tspan class="d">               # competitive programming — still solving problems for fun</tspan></text>
+<text x="20" y="405" clip-path="url(#c4)" id="p4" class="ln"><tspan class="g">subhash@dev</tspan><tspan class="d">:</tspan><tspan class="h">~</tspan><tspan class="d">$ </tspan><tspan class="c">cat leetcode.txt</tspan></text>
+<text x="20" y="426" id="o21" class="ln"><tspan class="o">badge  : </tspan><tspan class="m">Knight</tspan><tspan class="o">   rating : </tspan><tspan class="g">2010+</tspan></text>
+<text x="20" y="447" id="o22" class="ln"><tspan class="o">note   : leetcode hard isn&#x27;t hard anymore.</tspan></text>
+<text x="20" y="468" id="o23" class="ln"><tspan class="d">         not overconfidence — it is what it is, in p98 scenarios.</tspan></text>
+<text x="20" y="497" clip-path="url(#c5)" id="p5" class="ln"><tspan class="g">subhash@dev</tspan><tspan class="d">:</tspan><tspan class="h">~</tspan><tspan class="d">$ </tspan><tspan class="c">cat ~/.product-notes</tspan></text>
+<text x="20" y="518" id="o26" class="ln"><tspan class="d"># things I try to stick to (still learning most of them)</tspan></text>
+<text x="20" y="539" id="o27" class="ln"><tspan class="o">- start from the user&#x27;s problem, not the tech I want to use</tspan></text>
+<text x="20" y="560" id="o28" class="ln"><tspan class="o">- ship the smallest useful version, then listen</tspan></text>
+<text x="20" y="581" id="o29" class="ln"><tspan class="o">- usage &gt; likes. 3k users taught me more than any README</tspan></text>
+<text x="20" y="602" id="o30" class="ln"><tspan class="o">- boring tech in prod, fun tech on weekends</tspan></text>
+<text x="20" y="623" id="o31" class="ln"><tspan class="o">- design for failure: retries, timeouts, idempotency</tspan></text>
+<text x="20" y="652" clip-path="url(#c6)" id="p6" class="ln"><tspan class="g">subhash@dev</tspan><tspan class="d">:</tspan><tspan class="h">~</tspan><tspan class="d">$ </tspan><tspan class="c">cat stack.yml</tspan></text>
+<text x="20" y="673" id="o34" class="ln"><tspan class="h">languages</tspan><tspan class="o"> : [java, c++, node.js, python]</tspan></text>
+<text x="20" y="694" id="o35" class="ln"><tspan class="h">transport</tspan><tspan class="o"> : [kafka, grpc, rest, redis]</tspan></text>
+<text x="20" y="715" id="o36" class="ln"><tspan class="h">storage  </tspan><tspan class="o"> : [postgresql, mongodb, mysql]</tspan></text>
+<text x="20" y="736" id="o37" class="ln"><tspan class="h">infra    </tspan><tspan class="o"> : [docker, kubernetes, aws, linux]</tspan></text>
+<text x="20" y="765" clip-path="url(#c7)" id="p7" class="ln"><tspan class="g">subhash@dev</tspan><tspan class="d">:</tspan><tspan class="h">~</tspan><tspan class="d">$ </tspan><tspan class="c">cat ~/whats-next.txt</tspan></text>
+<text x="20" y="786" id="o40" class="ln"><tspan class="o">want  : fast-paced companies, small teams, high ownership</tspan></text>
+<text x="20" y="807" id="o41" class="ln"><tspan class="o">like  : shipping often, close to users, owning things end to end</tspan></text>
+<text x="20" y="828" id="o42" class="ln"><tspan class="o">ping  : </tspan><tspan class="h">x.com/ns237d</tspan></text>
+<text x="20" y="857" clip-path="url(#c8)" id="p8" class="ln"><tspan class="g">subhash@dev</tspan><tspan class="d">:</tspan><tspan class="h">~</tspan><tspan class="d">$ </tspan><tspan class="c">echo $DISCLAIMER</tspan></text>
+<text x="20" y="878" id="o45" class="ln"><tspan class="o">opinions are personal. I still write better code than AI (for now), and I play with AI anyway.</tspan></text>
+<g id="fin" class="ln"><text x="20" y="907"><tspan class="g">subhash@dev</tspan><tspan class="d">:</tspan><tspan class="h">~</tspan><tspan class="d">$ </tspan></text><rect x="147" y="893" width="9" height="18" fill="#c9d1d9" class="cur"/></g>
+</svg>

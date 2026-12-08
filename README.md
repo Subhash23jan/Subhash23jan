@@ -1,28 +1,13 @@
-# Subhash
+<p align="center">
+  <img src="./assets/terminal.svg" width="100%"
+       alt="Terminal: Subhash, MTS @ NetApp (ex Instawork, Xflowpay). Building random-picker.app (~3k users) and skiplogin.com. Lab: custom hash function, LLMs/SLMs, local models, competitive programming. LeetCode Knight, 2010+. Wants to work at fast-paced companies with small teams and high ownership. Stack: Java, C++, Node.js, Python, Kafka, gRPC, Redis, Postgres, Kubernetes, AWS."/>
+</p>
 
-Backend engineer at **NetApp**.
+<p align="center">
+  <a href="https://x.com/ns237d"><code>x.com/ns237d</code></a> ·
+  <a href="https://linkedin.com/in/subhash-d"><code>linkedin</code></a> ·
+  <a href="https://random-picker.app"><code>random-picker.app</code></a> ·
+  <a href="https://skiplogin.com"><code>skiplogin.com</code></a>
+</p>
 
-FYI: I write better code than AI do ( as of now) and I play with AI 
-
-I build reliable backend systems, distributed services, and event-driven applications.
-
-## What I work with
-
-- Java, C++, Node.js, Python
-- Kafka, gRPC, REST, Redis
-- PostgreSQL, MongoDB, MySQL
-- Docker, Kubernetes, AWS, Linux
-
-## Current focus
-
-- Distributed systems
-- Event-driven architecture
-- Backend performance and reliability
-- Async workflows and microservices
-
-## Links
-
-- [LinkedIn](https://linkedin.com/in/subhash-d)
-- [GitHub](https://github.com/Subhash23jan)
-
-> Build simple. Design for failure. Keep learning.
+<p align="center"><sub>build simple · design for failure · keep learning</sub></p>
