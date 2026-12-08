@@ -1,55 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="330" viewBox="0 0 820 330">
-  <style>
-    .bg   { fill: #0d1117; }
-    .bar  { fill: #161b22; }
-    .t    { font: 15px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; fill: #c9d1d9; white-space: pre; }
-    .p    { fill: #3fb950; }   /* prompt */
-    .c    { fill: #c9d1d9; }   /* command */
-    .o    { fill: #8b949e; }   /* output */
-    .h    { fill: #58a6ff; }   /* highlight */
-    .y    { fill: #d29922; }
-    .dim  { fill: #6e7681; }
-    .ln   { opacity: 0; animation: show 0.01s forwards; }
-    @keyframes show { to { opacity: 1; } }
-    @keyframes type { from { width: 0; } }
-    @keyframes blink { 50% { opacity: 0; } }
-    .cursor { animation: blink 1s step-end infinite; }
-  </style>
-
-  <rect class="bg" width="820" height="330" rx="10"/>
-  <rect class="bar" width="820" height="34" rx="10"/>
-  <rect class="bar" y="20" width="820" height="14"/>
-  <circle cx="22" cy="17" r="6" fill="#ff5f56"/>
-  <circle cx="42" cy="17" r="6" fill="#ffbd2e"/>
-  <circle cx="62" cy="17" r="6" fill="#27c93f"/>
-  <text x="410" y="22" text-anchor="middle" class="t dim" style="font-size:13px">subhash@dev: ~</text>
-
-  <defs>
-    <clipPath id="c1"><rect x="0" y="45"  height="24" width="820" style="animation: type 0.8s steps(8)  0.3s both"/></clipPath>
-    <clipPath id="c2"><rect x="0" y="99"  height="24" width="820" style="animation: type 1.0s steps(18) 1.8s both"/></clipPath>
-    <clipPath id="c3"><rect x="0" y="153" height="24" width="820" style="animation: type 1.0s steps(20) 3.5s both"/></clipPath>
-    <clipPath id="c4"><rect x="0" y="207" height="24" width="820" style="animation: type 1.2s steps(36) 5.2s both"/></clipPath>
-  </defs>
-
-  <!-- 1 -->
-  <text x="20" y="62" class="t" clip-path="url(#c1)"><tspan class="p">subhash@dev</tspan><tspan class="dim">:</tspan><tspan class="h">~</tspan><tspan class="dim">$ </tspan><tspan class="c">whoami</tspan></text>
-  <text x="20" y="86" class="t ln" style="animation-delay:1.3s"><tspan class="o">Subhash · MTS @ </tspan><tspan class="h">NetApp</tspan><tspan class="o"> · backend + distributed systems</tspan></text>
-
-  <!-- 2 -->
-  <text x="20" y="116" class="t" clip-path="url(#c2)"><tspan class="p">subhash@dev</tspan><tspan class="dim">:</tspan><tspan class="h">~</tspan><tspan class="dim">$ </tspan><tspan class="c">cat previously.txt</tspan></text>
-  <text x="20" y="140" class="t ln" style="animation-delay:3.0s"><tspan class="o">Instawork → Xflowpay → </tspan><tspan class="h">NetApp</tspan></text>
-
-  <!-- 3 -->
-  <text x="20" y="170" class="t" clip-path="url(#c3)"><tspan class="p">subhash@dev</tspan><tspan class="dim">:</tspan><tspan class="h">~</tspan><tspan class="dim">$ </tspan><tspan class="c">ls ~/side-projects</tspan></text>
-  <text x="20" y="194" class="t ln" style="animation-delay:4.7s"><tspan class="y">random-picker.app/</tspan><tspan class="o">   </tspan><tspan class="y">skiplogin.com/</tspan></text>
-
-  <!-- 4 -->
-  <text x="20" y="224" class="t" clip-path="url(#c4)"><tspan class="p">subhash@dev</tspan><tspan class="dim">:</tspan><tspan class="h">~</tspan><tspan class="dim">$ </tspan><tspan class="c">cat random-picker.app/users | wc -l</tspan></text>
-  <text x="20" y="248" class="t ln" style="animation-delay:6.6s"><tspan class="p">~3000</tspan><tspan class="dim">   # actual users, not stars</tspan></text>
-
-  <!-- prompt -->
-  <g class="ln" style="animation-delay:7.3s">
-    <text x="20" y="290" class="t"><tspan class="p">subhash@dev</tspan><tspan class="dim">:</tspan><tspan class="h">~</tspan><tspan class="dim">$ </tspan></text>
-    <rect x="158" y="276" width="9" height="18" fill="#c9d1d9" class="cursor"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="839" viewBox="0 0 900 839">
+<style>
+text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace; white-space: pre; }
+.c { fill: #e6edf3; } .o { fill: #8b949e; } .h { fill: #58a6ff; } .g { fill: #3fb950; }
+.y { fill: #d29922; } .d { fill: #6e7681; } .m { fill: #bc8cff; }
+.ln { opacity: 0; animation: show .01s forwards; }
+.cur { animation: blink 1s step-end infinite; }
+@keyframes show { to { opacity: 1; } }
+@keyframes type { from { width: var(--w0); } }
+@keyframes blink { 50% { opacity: 0; } }
+</style>
+<rect width="900" height="839" rx="10" fill="#0d1117"/>
+<path d="M0 10a10 10 0 0 1 10-10h880a10 10 0 0 1 10 10v24h-900z" fill="#161b22"/>
+<circle cx="22" cy="17" r="6" fill="#ff5f56"/><circle cx="42" cy="17" r="6" fill="#ffbd2e"/><circle cx="62" cy="17" r="6" fill="#27c93f"/>
+<text x="450" y="22" text-anchor="middle" class="d" style="font-size:13px">subhash@dev: ~ — zsh</text>
+<defs>
+<clipPath id="c0"><rect x="20" y="42" height="23" width="207" style="--w0:127px;animation:type 0.27s steps(6) 0.40s both"/></clipPath>
+<clipPath id="c1"><rect x="20" y="92" height="23" width="444" style="--w0:127px;animation:type 1.53s steps(34) 1.44s both"/></clipPath>
+<clipPath id="c2"><rect x="20" y="184" height="23" width="376" style="--w0:127px;animation:type 1.17s steps(26) 3.88s both"/></clipPath>
+<clipPath id="c3"><rect x="20" y="276" height="23" width="224" style="--w0:127px;animation:type 0.36s steps(8) 5.96s both"/></clipPath>
+<clipPath id="c4"><rect x="20" y="389" height="23" width="292" style="--w0:127px;animation:type 0.72s steps(16) 7.30s both"/></clipPath>
+<clipPath id="c5"><rect x="20" y="481" height="23" width="326" style="--w0:127px;animation:type 0.9s steps(20) 8.93s both"/></clipPath>
+<clipPath id="c6"><rect x="20" y="636" height="23" width="267" style="--w0:127px;animation:type 0.58s steps(13) 10.95s both"/></clipPath>
+<clipPath id="c7"><rect x="20" y="749" height="23" width="292" style="--w0:127px;animation:type 0.72s steps(16) 12.51s both"/></clipPath>
+</defs>
+<text x="20" y="58" clip-path="url(#c0)" class="ln" style="animation-delay:0.40s"><tspan class="g">subhash@dev</tspan><tspan class="d">:</tspan><tspan class="h">~</tspan><tspan class="d">$ </tspan><tspan class="c">whoami</tspan></text>
+<text x="20" y="79" class="ln" style="animation-delay:0.92s"><tspan class="o">Subhash · MTS @ </tspan><tspan class="h">NetApp</tspan><tspan class="o"> · backend + distributed systems</tspan></text>
+<text x="20" y="108" clip-path="url(#c1)" class="ln" style="animation-delay:1.44s"><tspan class="g">subhash@dev</tspan><tspan class="d">:</tspan><tspan class="h">~</tspan><tspan class="d">$ </tspan><tspan class="c">git log --oneline --reverse career</tspan></text>
+<text x="20" y="129" class="ln" style="animation-delay:3.22s"><tspan class="y">3c9a0f2</tspan><tspan class="o"> init: joined Instawork</tspan></text>
+<text x="20" y="150" class="ln" style="animation-delay:3.29s"><tspan class="y">7b2e4d1</tspan><tspan class="o"> feat: moved to Xflowpay</tspan></text>
+<text x="20" y="171" class="ln" style="animation-delay:3.36s"><tspan class="y">a1f3c9e</tspan><tspan class="o"> feat: MTS @ NetApp </tspan><tspan class="g">(HEAD -&gt; main)</tspan></text>
+<text x="20" y="200" clip-path="url(#c2)" class="ln" style="animation-delay:3.88s"><tspan class="g">subhash@dev</tspan><tspan class="d">:</tspan><tspan class="h">~</tspan><tspan class="d">$ </tspan><tspan class="c">ps aux | grep side-project</tspan></text>
+<text x="20" y="221" class="ln" style="animation-delay:5.30s"><tspan class="d">PID  PROJECT             STATUS    NOTE</tspan></text>
+<text x="20" y="242" class="ln" style="animation-delay:5.37s"><tspan class="o">101  </tspan><tspan class="y">random-picker.app</tspan><tspan class="o">   </tspan><tspan class="g">running </tspan><tspan class="o">  ~3k users. small tool, people actually use it</tspan></text>
+<text x="20" y="263" class="ln" style="animation-delay:5.44s"><tspan class="o">102  </tspan><tspan class="y">skiplogin.com</tspan><tspan class="o">       </tspan><tspan class="h">building</tspan><tspan class="o">  shipping, not announcing</tspan></text>
+<text x="20" y="292" clip-path="url(#c3)" class="ln" style="animation-delay:5.96s"><tspan class="g">subhash@dev</tspan><tspan class="d">:</tspan><tspan class="h">~</tspan><tspan class="d">$ </tspan><tspan class="c">ls ~/lab</tspan></text>
+<text x="20" y="313" class="ln" style="animation-delay:6.57s"><tspan class="y">custom-hash-fn/</tspan><tspan class="d">   # wrote my own hash function to see what makes one good (or bad)</tspan></text>
+<text x="20" y="334" class="ln" style="animation-delay:6.64s"><tspan class="y">llm-slm/</tspan><tspan class="d">          # learning how LLMs &amp; small LMs work under the hood</tspan></text>
+<text x="20" y="355" class="ln" style="animation-delay:6.71s"><tspan class="y">local-models/</tspan><tspan class="d">     # running models on my own machine, seeing what small ones can do</tspan></text>
+<text x="20" y="376" class="ln" style="animation-delay:6.78s"><tspan class="y">cp/</tspan><tspan class="d">               # competitive programming — still solving problems for fun</tspan></text>
+<text x="20" y="405" clip-path="url(#c4)" class="ln" style="animation-delay:7.30s"><tspan class="g">subhash@dev</tspan><tspan class="d">:</tspan><tspan class="h">~</tspan><tspan class="d">$ </tspan><tspan class="c">cat leetcode.txt</tspan></text>
+<text x="20" y="426" class="ln" style="animation-delay:8.27s"><tspan class="o">badge  : </tspan><tspan class="m">Knight</tspan><tspan class="o">   rating : </tspan><tspan class="g">2010+</tspan></text>
+<text x="20" y="447" class="ln" style="animation-delay:8.34s"><tspan class="o">note   : leetcode hard isn&#x27;t hard anymore.</tspan></text>
+<text x="20" y="468" class="ln" style="animation-delay:8.41s"><tspan class="d">         not overconfidence — it is what it is, in p98 scenarios.</tspan></text>
+<text x="20" y="497" clip-path="url(#c5)" class="ln" style="animation-delay:8.93s"><tspan class="g">subhash@dev</tspan><tspan class="d">:</tspan><tspan class="h">~</tspan><tspan class="d">$ </tspan><tspan class="c">cat ~/.product-notes</tspan></text>
+<text x="20" y="518" class="ln" style="animation-delay:10.08s"><tspan class="d"># things I try to stick to (still learning most of them)</tspan></text>
+<text x="20" y="539" class="ln" style="animation-delay:10.15s"><tspan class="o">- start from the user&#x27;s problem, not the tech I want to use</tspan></text>
+<text x="20" y="560" class="ln" style="animation-delay:10.22s"><tspan class="o">- ship the smallest useful version, then listen</tspan></text>
+<text x="20" y="581" class="ln" style="animation-delay:10.29s"><tspan class="o">- usage &gt; likes. 3k users taught me more than any README</tspan></text>
+<text x="20" y="602" class="ln" style="animation-delay:10.36s"><tspan class="o">- boring tech in prod, fun tech on weekends</tspan></text>
+<text x="20" y="623" class="ln" style="animation-delay:10.43s"><tspan class="o">- design for failure: retries, timeouts, idempotency</tspan></text>
+<text x="20" y="652" clip-path="url(#c6)" class="ln" style="animation-delay:10.95s"><tspan class="g">subhash@dev</tspan><tspan class="d">:</tspan><tspan class="h">~</tspan><tspan class="d">$ </tspan><tspan class="c">cat stack.yml</tspan></text>
+<text x="20" y="673" class="ln" style="animation-delay:11.78s"><tspan class="h">languages</tspan><tspan class="o"> : [java, c++, node.js, python]</tspan></text>
+<text x="20" y="694" class="ln" style="animation-delay:11.85s"><tspan class="h">transport</tspan><tspan class="o"> : [kafka, grpc, rest, redis]</tspan></text>
+<text x="20" y="715" class="ln" style="animation-delay:11.92s"><tspan class="h">storage  </tspan><tspan class="o"> : [postgresql, mongodb, mysql]</tspan></text>
+<text x="20" y="736" class="ln" style="animation-delay:11.99s"><tspan class="h">infra    </tspan><tspan class="o"> : [docker, kubernetes, aws, linux]</tspan></text>
+<text x="20" y="765" clip-path="url(#c7)" class="ln" style="animation-delay:12.51s"><tspan class="g">subhash@dev</tspan><tspan class="d">:</tspan><tspan class="h">~</tspan><tspan class="d">$ </tspan><tspan class="c">echo $DISCLAIMER</tspan></text>
+<text x="20" y="786" class="ln" style="animation-delay:13.48s"><tspan class="o">opinions are personal. I still write better code than AI (for now), and I play with AI anyway.</tspan></text>
+<g class="ln" style="animation-delay:14.00s"><text x="20" y="815"><tspan class="g">subhash@dev</tspan><tspan class="d">:</tspan><tspan class="h">~</tspan><tspan class="d">$ </tspan></text><rect x="147" y="801" width="9" height="18" fill="#c9d1d9" class="cur"/></g>
 </svg>
