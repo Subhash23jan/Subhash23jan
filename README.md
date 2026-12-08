@@ -1,28 +1,55 @@
-# Subhash
+<p align="center">
+  <img src="./assets/terminal.svg" alt="subhash@dev:~$ whoami — MTS @ NetApp, building random-picker.app and skiplogin.com" width="100%"/>
+</p>
 
-Backend engineer at **NetApp**.
+```console
+subhash@dev:~$ git log --oneline --reverse career
+3c9a0f2 init: joined Xflowpay
+7b2e4d1 feat: moved to Instawork
+a1f3c9e feat: MTS @ NetApp            (HEAD -> main)
+```
 
-FYI: I write better code than AI do ( as of now) and I play with AI 
+```console
+subhash@dev:~$ ps aux | grep side-project
+PID   PROJECT              STATUS      NOTE
+101   random-picker.app    running     ~3k users. small tool, people actually use it
+102   skiplogin.com        building    in progress — shipping, not announcing
+```
 
-I build reliable backend systems, distributed services, and event-driven applications.
+```console
+subhash@dev:~$ cat ~/.product-notes
+# things I try to stick to (still learning most of them)
+- start from the user's problem, not the tech I want to use
+- ship the smallest useful version, then listen
+- usage > likes. 3k users taught me more than any side-project README
+- boring tech in prod, fun tech on weekends
+- design for failure — retries, timeouts, idempotency, the unglamorous bits
+```
 
-## What I work with
+```console
+subhash@dev:~$ cat stack.yml
+languages : [java, c++, node.js, python]
+transport : [kafka, grpc, rest, redis]
+storage   : [postgresql, mongodb, mysql]
+infra     : [docker, kubernetes, aws, linux]
+into      : [distributed systems, event-driven arch, async workflows]
+```
 
-- Java, C++, Node.js, Python
-- Kafka, gRPC, REST, Redis
-- PostgreSQL, MongoDB, MySQL
-- Docker, Kubernetes, AWS, Linux
+```console
+subhash@dev:~$ echo $DISCLAIMER
+opinions are personal. I still write better code than AI (for now) — and I play with AI anyway.
+```
 
-## Current focus
+```console
+subhash@dev:~$ ls ~/links
+```
 
-- Distributed systems
-- Event-driven architecture
-- Backend performance and reliability
-- Async workflows and microservices
+[`x.com/ns237d`](https://x.com/ns237d) &nbsp;·&nbsp;
+[`linkedin`](https://linkedin.com/in/subhash-d) &nbsp;·&nbsp;
+[`random-picker.app`](https://random-picker.app) &nbsp;·&nbsp;
+[`skiplogin.com`](https://skiplogin.com)
 
-## Links
-
-- [LinkedIn](https://linkedin.com/in/subhash-d)
-- [GitHub](https://github.com/Subhash23jan)
-
+```console
+subhash@dev:~$ exit
 > Build simple. Design for failure. Keep learning.
+```
