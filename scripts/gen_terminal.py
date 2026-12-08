@@ -8,7 +8,7 @@ from pathlib import Path
 # classes: o=output, h=blue, g=green, y=yellow, d=dim, m=magenta
 SESSION = [
     ("whoami", [
-        [("o", "Subhash · MTS @ "), ("h", "NetApp"), ("o", " · backend + distributed systems")],
+        [("o", "Subhash · MTS @ "), ("h", "NetApp"), ("o", " · backend engineer, part-time product person (side projects)")],
     ]),
     ("git log --oneline --reverse career", [
         [("y", "3c9a0f2"), ("o", " init: joined Instawork")],
