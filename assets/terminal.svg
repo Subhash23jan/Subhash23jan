@@ -5,53 +5,53 @@ text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mo
 .y { fill: #d29922; } .d { fill: #6e7681; } .m { fill: #bc8cff; }
 .ln { opacity: 0; }
 .cur { animation: blink 1s step-end infinite; }
-@keyframes kr0{0%,1.834%{width:127px;animation-timing-function:steps(6,end)}3.072%,100%{width:207px}}#r0{animation:kr0 21.81s linear infinite}
-@keyframes kp0{0%,1.834%{opacity:0}1.880%,99%{opacity:1}100%{opacity:0}}#p0{animation:kp0 21.81s linear infinite}
-@keyframes ko2{0%,4.218%{opacity:0}4.264%,99%{opacity:1}100%{opacity:0}}#o2{animation:ko2 21.81s linear infinite}
-@keyframes kr1{0%,6.602%{width:127px;animation-timing-function:steps(34,end)}13.618%,100%{width:444px}}#r1{animation:kr1 21.81s linear infinite}
-@keyframes kp1{0%,6.602%{opacity:0}6.648%,99%{opacity:1}100%{opacity:0}}#p1{animation:kp1 21.81s linear infinite}
-@keyframes ko5{0%,14.764%{opacity:0}14.810%,99%{opacity:1}100%{opacity:0}}#o5{animation:ko5 21.81s linear infinite}
-@keyframes ko6{0%,15.085%{opacity:0}15.131%,99%{opacity:1}100%{opacity:0}}#o6{animation:ko6 21.81s linear infinite}
-@keyframes ko7{0%,15.406%{opacity:0}15.452%,99%{opacity:1}100%{opacity:0}}#o7{animation:ko7 21.81s linear infinite}
-@keyframes kr2{0%,17.790%{width:127px;animation-timing-function:steps(26,end)}23.155%,100%{width:376px}}#r2{animation:kr2 21.81s linear infinite}
-@keyframes kp2{0%,17.790%{opacity:0}17.836%,99%{opacity:1}100%{opacity:0}}#p2{animation:kp2 21.81s linear infinite}
-@keyframes ko10{0%,24.301%{opacity:0}24.347%,99%{opacity:1}100%{opacity:0}}#o10{animation:ko10 21.81s linear infinite}
-@keyframes ko11{0%,24.622%{opacity:0}24.668%,99%{opacity:1}100%{opacity:0}}#o11{animation:ko11 21.81s linear infinite}
-@keyframes ko12{0%,24.943%{opacity:0}24.989%,99%{opacity:1}100%{opacity:0}}#o12{animation:ko12 21.81s linear infinite}
-@keyframes kr3{0%,27.327%{width:127px;animation-timing-function:steps(8,end)}28.978%,100%{width:224px}}#r3{animation:kr3 21.81s linear infinite}
-@keyframes kp3{0%,27.327%{opacity:0}27.373%,99%{opacity:1}100%{opacity:0}}#p3{animation:kp3 21.81s linear infinite}
-@keyframes ko15{0%,30.124%{opacity:0}30.170%,99%{opacity:1}100%{opacity:0}}#o15{animation:ko15 21.81s linear infinite}
-@keyframes ko16{0%,30.445%{opacity:0}30.491%,99%{opacity:1}100%{opacity:0}}#o16{animation:ko16 21.81s linear infinite}
-@keyframes ko17{0%,30.766%{opacity:0}30.812%,99%{opacity:1}100%{opacity:0}}#o17{animation:ko17 21.81s linear infinite}
-@keyframes ko18{0%,31.087%{opacity:0}31.133%,99%{opacity:1}100%{opacity:0}}#o18{animation:ko18 21.81s linear infinite}
-@keyframes kr4{0%,33.471%{width:127px;animation-timing-function:steps(16,end)}36.772%,100%{width:292px}}#r4{animation:kr4 21.81s linear infinite}
-@keyframes kp4{0%,33.471%{opacity:0}33.517%,99%{opacity:1}100%{opacity:0}}#p4{animation:kp4 21.81s linear infinite}
-@keyframes ko21{0%,37.918%{opacity:0}37.964%,99%{opacity:1}100%{opacity:0}}#o21{animation:ko21 21.81s linear infinite}
-@keyframes ko22{0%,38.239%{opacity:0}38.285%,99%{opacity:1}100%{opacity:0}}#o22{animation:ko22 21.81s linear infinite}
-@keyframes ko23{0%,38.560%{opacity:0}38.606%,99%{opacity:1}100%{opacity:0}}#o23{animation:ko23 21.81s linear infinite}
-@keyframes kr5{0%,40.945%{width:127px;animation-timing-function:steps(20,end)}45.071%,100%{width:326px}}#r5{animation:kr5 21.81s linear infinite}
-@keyframes kp5{0%,40.945%{opacity:0}40.990%,99%{opacity:1}100%{opacity:0}}#p5{animation:kp5 21.81s linear infinite}
-@keyframes ko26{0%,46.217%{opacity:0}46.263%,99%{opacity:1}100%{opacity:0}}#o26{animation:ko26 21.81s linear infinite}
-@keyframes ko27{0%,46.538%{opacity:0}46.584%,99%{opacity:1}100%{opacity:0}}#o27{animation:ko27 21.81s linear infinite}
-@keyframes ko28{0%,46.859%{opacity:0}46.905%,99%{opacity:1}100%{opacity:0}}#o28{animation:ko28 21.81s linear infinite}
-@keyframes ko29{0%,47.180%{opacity:0}47.226%,99%{opacity:1}100%{opacity:0}}#o29{animation:ko29 21.81s linear infinite}
-@keyframes ko30{0%,47.501%{opacity:0}47.547%,99%{opacity:1}100%{opacity:0}}#o30{animation:ko30 21.81s linear infinite}
-@keyframes ko31{0%,47.822%{opacity:0}47.868%,99%{opacity:1}100%{opacity:0}}#o31{animation:ko31 21.81s linear infinite}
-@keyframes kr6{0%,50.206%{width:127px;animation-timing-function:steps(13,end)}52.866%,100%{width:267px}}#r6{animation:kr6 21.81s linear infinite}
-@keyframes kp6{0%,50.206%{opacity:0}50.252%,99%{opacity:1}100%{opacity:0}}#p6{animation:kp6 21.81s linear infinite}
-@keyframes ko34{0%,54.012%{opacity:0}54.058%,99%{opacity:1}100%{opacity:0}}#o34{animation:ko34 21.81s linear infinite}
-@keyframes ko35{0%,54.333%{opacity:0}54.379%,99%{opacity:1}100%{opacity:0}}#o35{animation:ko35 21.81s linear infinite}
-@keyframes ko36{0%,54.654%{opacity:0}54.700%,99%{opacity:1}100%{opacity:0}}#o36{animation:ko36 21.81s linear infinite}
-@keyframes ko37{0%,54.975%{opacity:0}55.021%,99%{opacity:1}100%{opacity:0}}#o37{animation:ko37 21.81s linear infinite}
-@keyframes kr7{0%,57.359%{width:127px;animation-timing-function:steps(20,end)}61.486%,100%{width:326px}}#r7{animation:kr7 21.81s linear infinite}
-@keyframes kp7{0%,57.359%{opacity:0}57.405%,99%{opacity:1}100%{opacity:0}}#p7{animation:kp7 21.81s linear infinite}
-@keyframes ko40{0%,62.632%{opacity:0}62.678%,99%{opacity:1}100%{opacity:0}}#o40{animation:ko40 21.81s linear infinite}
-@keyframes ko41{0%,62.953%{opacity:0}62.999%,99%{opacity:1}100%{opacity:0}}#o41{animation:ko41 21.81s linear infinite}
-@keyframes ko42{0%,63.274%{opacity:0}63.320%,99%{opacity:1}100%{opacity:0}}#o42{animation:ko42 21.81s linear infinite}
-@keyframes kr8{0%,65.658%{width:127px;animation-timing-function:steps(16,end)}68.959%,100%{width:292px}}#r8{animation:kr8 21.81s linear infinite}
-@keyframes kp8{0%,65.658%{opacity:0}65.704%,99%{opacity:1}100%{opacity:0}}#p8{animation:kp8 21.81s linear infinite}
-@keyframes ko45{0%,70.105%{opacity:0}70.151%,99%{opacity:1}100%{opacity:0}}#o45{animation:ko45 21.81s linear infinite}
-@keyframes kfin{0%,72.490%{opacity:0}72.536%,99%{opacity:1}100%{opacity:0}}#fin{animation:kfin 21.81s linear infinite}
+@keyframes kr0{0%,0.873%{width:127px;animation-timing-function:steps(6,end)}1.463%,100%{width:207px}}#r0{animation:kr0 45.81s linear infinite}
+@keyframes kp0{0%,0.873%{opacity:0}0.895%,99%{opacity:1}100%{opacity:0}}#p0{animation:kp0 45.81s linear infinite}
+@keyframes ko2{0%,2.008%{opacity:0}2.030%,99%{opacity:1}100%{opacity:0}}#o2{animation:ko2 45.81s linear infinite}
+@keyframes kr1{0%,3.143%{width:127px;animation-timing-function:steps(34,end)}6.483%,100%{width:444px}}#r1{animation:kr1 45.81s linear infinite}
+@keyframes kp1{0%,3.143%{opacity:0}3.165%,99%{opacity:1}100%{opacity:0}}#p1{animation:kp1 45.81s linear infinite}
+@keyframes ko5{0%,7.029%{opacity:0}7.051%,99%{opacity:1}100%{opacity:0}}#o5{animation:ko5 45.81s linear infinite}
+@keyframes ko6{0%,7.182%{opacity:0}7.204%,99%{opacity:1}100%{opacity:0}}#o6{animation:ko6 45.81s linear infinite}
+@keyframes ko7{0%,7.335%{opacity:0}7.356%,99%{opacity:1}100%{opacity:0}}#o7{animation:ko7 45.81s linear infinite}
+@keyframes kr2{0%,8.470%{width:127px;animation-timing-function:steps(26,end)}11.024%,100%{width:376px}}#r2{animation:kr2 45.81s linear infinite}
+@keyframes kp2{0%,8.470%{opacity:0}8.492%,99%{opacity:1}100%{opacity:0}}#p2{animation:kp2 45.81s linear infinite}
+@keyframes ko10{0%,11.570%{opacity:0}11.591%,99%{opacity:1}100%{opacity:0}}#o10{animation:ko10 45.81s linear infinite}
+@keyframes ko11{0%,11.722%{opacity:0}11.744%,99%{opacity:1}100%{opacity:0}}#o11{animation:ko11 45.81s linear infinite}
+@keyframes ko12{0%,11.875%{opacity:0}11.897%,99%{opacity:1}100%{opacity:0}}#o12{animation:ko12 45.81s linear infinite}
+@keyframes kr3{0%,13.010%{width:127px;animation-timing-function:steps(8,end)}13.796%,100%{width:224px}}#r3{animation:kr3 45.81s linear infinite}
+@keyframes kp3{0%,13.010%{opacity:0}13.032%,99%{opacity:1}100%{opacity:0}}#p3{animation:kp3 45.81s linear infinite}
+@keyframes ko15{0%,14.342%{opacity:0}14.364%,99%{opacity:1}100%{opacity:0}}#o15{animation:ko15 45.81s linear infinite}
+@keyframes ko16{0%,14.495%{opacity:0}14.516%,99%{opacity:1}100%{opacity:0}}#o16{animation:ko16 45.81s linear infinite}
+@keyframes ko17{0%,14.647%{opacity:0}14.669%,99%{opacity:1}100%{opacity:0}}#o17{animation:ko17 45.81s linear infinite}
+@keyframes ko18{0%,14.800%{opacity:0}14.822%,99%{opacity:1}100%{opacity:0}}#o18{animation:ko18 45.81s linear infinite}
+@keyframes kr4{0%,15.935%{width:127px;animation-timing-function:steps(16,end)}17.507%,100%{width:292px}}#r4{animation:kr4 45.81s linear infinite}
+@keyframes kp4{0%,15.935%{opacity:0}15.957%,99%{opacity:1}100%{opacity:0}}#p4{animation:kp4 45.81s linear infinite}
+@keyframes ko21{0%,18.053%{opacity:0}18.075%,99%{opacity:1}100%{opacity:0}}#o21{animation:ko21 45.81s linear infinite}
+@keyframes ko22{0%,18.206%{opacity:0}18.227%,99%{opacity:1}100%{opacity:0}}#o22{animation:ko22 45.81s linear infinite}
+@keyframes ko23{0%,18.358%{opacity:0}18.380%,99%{opacity:1}100%{opacity:0}}#o23{animation:ko23 45.81s linear infinite}
+@keyframes kr5{0%,19.494%{width:127px;animation-timing-function:steps(20,end)}21.458%,100%{width:326px}}#r5{animation:kr5 45.81s linear infinite}
+@keyframes kp5{0%,19.494%{opacity:0}19.515%,99%{opacity:1}100%{opacity:0}}#p5{animation:kp5 45.81s linear infinite}
+@keyframes ko26{0%,22.004%{opacity:0}22.026%,99%{opacity:1}100%{opacity:0}}#o26{animation:ko26 45.81s linear infinite}
+@keyframes ko27{0%,22.157%{opacity:0}22.179%,99%{opacity:1}100%{opacity:0}}#o27{animation:ko27 45.81s linear infinite}
+@keyframes ko28{0%,22.310%{opacity:0}22.331%,99%{opacity:1}100%{opacity:0}}#o28{animation:ko28 45.81s linear infinite}
+@keyframes ko29{0%,22.462%{opacity:0}22.484%,99%{opacity:1}100%{opacity:0}}#o29{animation:ko29 45.81s linear infinite}
+@keyframes ko30{0%,22.615%{opacity:0}22.637%,99%{opacity:1}100%{opacity:0}}#o30{animation:ko30 45.81s linear infinite}
+@keyframes ko31{0%,22.768%{opacity:0}22.790%,99%{opacity:1}100%{opacity:0}}#o31{animation:ko31 45.81s linear infinite}
+@keyframes kr6{0%,23.903%{width:127px;animation-timing-function:steps(13,end)}25.169%,100%{width:267px}}#r6{animation:kr6 45.81s linear infinite}
+@keyframes kp6{0%,23.903%{opacity:0}23.925%,99%{opacity:1}100%{opacity:0}}#p6{animation:kp6 45.81s linear infinite}
+@keyframes ko34{0%,25.715%{opacity:0}25.737%,99%{opacity:1}100%{opacity:0}}#o34{animation:ko34 45.81s linear infinite}
+@keyframes ko35{0%,25.868%{opacity:0}25.890%,99%{opacity:1}100%{opacity:0}}#o35{animation:ko35 45.81s linear infinite}
+@keyframes ko36{0%,26.021%{opacity:0}26.042%,99%{opacity:1}100%{opacity:0}}#o36{animation:ko36 45.81s linear infinite}
+@keyframes ko37{0%,26.173%{opacity:0}26.195%,99%{opacity:1}100%{opacity:0}}#o37{animation:ko37 45.81s linear infinite}
+@keyframes kr7{0%,27.308%{width:127px;animation-timing-function:steps(20,end)}29.273%,100%{width:326px}}#r7{animation:kr7 45.81s linear infinite}
+@keyframes kp7{0%,27.308%{opacity:0}27.330%,99%{opacity:1}100%{opacity:0}}#p7{animation:kp7 45.81s linear infinite}
+@keyframes ko40{0%,29.819%{opacity:0}29.841%,99%{opacity:1}100%{opacity:0}}#o40{animation:ko40 45.81s linear infinite}
+@keyframes ko41{0%,29.972%{opacity:0}29.993%,99%{opacity:1}100%{opacity:0}}#o41{animation:ko41 45.81s linear infinite}
+@keyframes ko42{0%,30.124%{opacity:0}30.146%,99%{opacity:1}100%{opacity:0}}#o42{animation:ko42 45.81s linear infinite}
+@keyframes kr8{0%,31.260%{width:127px;animation-timing-function:steps(16,end)}32.831%,100%{width:292px}}#r8{animation:kr8 45.81s linear infinite}
+@keyframes kp8{0%,31.260%{opacity:0}31.281%,99%{opacity:1}100%{opacity:0}}#p8{animation:kp8 45.81s linear infinite}
+@keyframes ko45{0%,33.377%{opacity:0}33.399%,99%{opacity:1}100%{opacity:0}}#o45{animation:ko45 45.81s linear infinite}
+@keyframes kfin{0%,34.512%{opacity:0}34.534%,99%{opacity:1}100%{opacity:0}}#fin{animation:kfin 45.81s linear infinite}
 @keyframes blink { 50% { opacity: 0; } }
 </style>
 <rect width="900" height="931" rx="10" fill="#0d1117"/>
@@ -77,8 +77,8 @@ text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mo
 <text x="20" y="171" id="o7" class="ln"><tspan class="y">a1f3c9e</tspan><tspan class="o"> feat: MTS @ NetApp </tspan><tspan class="g">(HEAD -&gt; main)</tspan></text>
 <text x="20" y="200" clip-path="url(#c2)" id="p2" class="ln"><tspan class="g">subhash@dev</tspan><tspan class="d">:</tspan><tspan class="h">~</tspan><tspan class="d">$ </tspan><tspan class="c">ps aux | grep side-project</tspan></text>
 <text x="20" y="221" id="o10" class="ln"><tspan class="d">PID  PROJECT             STATUS    NOTE</tspan></text>
-<text x="20" y="242" id="o11" class="ln"><tspan class="o">101  </tspan><tspan class="y">random-picker.app</tspan><tspan class="o">   </tspan><tspan class="g">running </tspan><tspan class="o">  ~3k users. small tool, people actually use it</tspan></text>
-<text x="20" y="263" id="o12" class="ln"><tspan class="o">102  </tspan><tspan class="y">skiplogin.com</tspan><tspan class="o">       </tspan><tspan class="h">building</tspan><tspan class="o">  shipping, not announcing</tspan></text>
+<text x="20" y="242" id="o11" class="ln"><tspan class="o">101  </tspan><tspan class="y">random-picker.app</tspan><tspan class="o">   </tspan><tspan class="g">running </tspan><tspan class="o">  ~1k users/month, mostly Singapore, then US</tspan></text>
+<text x="20" y="263" id="o12" class="ln"><tspan class="o">102  </tspan><tspan class="y">skiplogin.com</tspan><tspan class="o">       </tspan><tspan class="h">building</tspan><tspan class="o">  ~1k users, still building</tspan></text>
 <text x="20" y="292" clip-path="url(#c3)" id="p3" class="ln"><tspan class="g">subhash@dev</tspan><tspan class="d">:</tspan><tspan class="h">~</tspan><tspan class="d">$ </tspan><tspan class="c">ls ~/lab</tspan></text>
 <text x="20" y="313" id="o15" class="ln"><tspan class="y">custom-hash-fn/</tspan><tspan class="d">   # wrote my own hash function to see what makes one good (or bad)</tspan></text>
 <text x="20" y="334" id="o16" class="ln"><tspan class="y">llm-slm/</tspan><tspan class="d">          # learning how LLMs &amp; small LMs work under the hood</tspan></text>
@@ -92,7 +92,7 @@ text { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mo
 <text x="20" y="518" id="o26" class="ln"><tspan class="d"># things I try to stick to (still learning most of them)</tspan></text>
 <text x="20" y="539" id="o27" class="ln"><tspan class="o">- start from the user&#x27;s problem, not the tech I want to use</tspan></text>
 <text x="20" y="560" id="o28" class="ln"><tspan class="o">- ship the smallest useful version, then listen</tspan></text>
-<text x="20" y="581" id="o29" class="ln"><tspan class="o">- usage &gt; likes. 3k users taught me more than any README</tspan></text>
+<text x="20" y="581" id="o29" class="ln"><tspan class="o">- usage &gt; likes. real users taught me more than any README</tspan></text>
 <text x="20" y="602" id="o30" class="ln"><tspan class="o">- boring tech in prod, fun tech on weekends</tspan></text>
 <text x="20" y="623" id="o31" class="ln"><tspan class="o">- design for failure: retries, timeouts, idempotency</tspan></text>
 <text x="20" y="652" clip-path="url(#c6)" id="p6" class="ln"><tspan class="g">subhash@dev</tspan><tspan class="d">:</tspan><tspan class="h">~</tspan><tspan class="d">$ </tspan><tspan class="c">cat stack.yml</tspan></text>
