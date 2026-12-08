@@ -58,10 +58,10 @@ SESSION = [
 PROMPT = "subhash@dev:~$ "
 W, PAD, TOP, LH, GAP = 900, 20, 58, 21, 8
 CW = 8.45                 # approx monospace char width at 14px
-TYPE = 0.045              # seconds per typed char
-OUT = 0.07                # seconds between output lines
-PAUSE = 0.45              # pause after output before next command
-HOLD = 30.0               # seconds the finished screen stays before the loop restarts
+TYPE = 0.09               # seconds per typed char
+OUT = 0.14                # seconds between output lines
+PAUSE = 0.9               # pause after output before next command
+HOLD = 120.0               # seconds the finished screen stays before the loop restarts
 
 y, t = TOP, 0.4
 body, clips, anims = [], [], []  # anims: (id, kind, start, typed_dur, chars, w0, w1)
@@ -78,7 +78,7 @@ for i, (cmd, outs) in enumerate(SESSION):
         f'<text x="{PAD}" y="{y}" clip-path="url(#c{i})" id="p{i}" class="ln">'
         f'<tspan class="g">subhash@dev</tspan><tspan class="d">:</tspan><tspan class="h">~</tspan>'
         f'<tspan class="d">$ </tspan><tspan class="c">{escape(cmd)}</tspan></text>')
-    t += dur + 0.25
+    t += dur + 0.5
     for segs in outs:
         y += LH
         spans = "".join(f'<tspan class="{c}">{escape(s)}</tspan>' for c, s in segs)
