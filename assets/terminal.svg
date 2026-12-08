@@ -71,7 +71,7 @@ text { font: 16px ui-monospace, SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mo
 <clipPath id="c8"><rect x="20" y="955" height="26" width="329" id="r8"/></clipPath>
 </defs>
 <text x="20" y="62" clip-path="url(#c0)" id="p0" class="ln"><tspan class="g">subhash@dev</tspan><tspan class="d">:</tspan><tspan class="h">~</tspan><tspan class="d">$ </tspan><tspan class="c">whoami</tspan></text>
-<text x="20" y="86" id="o2" class="ln"><tspan class="o">Subhash · MTS @ </tspan><tspan class="h">NetApp</tspan><tspan class="o"> · backend + distributed systems</tspan></text>
+<text x="20" y="86" id="o2" class="ln"><tspan class="o">Subhash · MTS @ </tspan><tspan class="h">NetApp</tspan><tspan class="o"> · backend engineer, part-time product person (side projects)</tspan></text>
 <text x="20" y="119" clip-path="url(#c1)" id="p1" class="ln"><tspan class="g">subhash@dev</tspan><tspan class="d">:</tspan><tspan class="h">~</tspan><tspan class="d">$ </tspan><tspan class="c">git log --oneline --reverse career</tspan></text>
 <text x="20" y="143" id="o5" class="ln"><tspan class="y">3c9a0f2</tspan><tspan class="o"> init: joined Instawork</tspan></text>
 <text x="20" y="167" id="o6" class="ln"><tspan class="y">7b2e4d1</tspan><tspan class="o"> feat: moved to Xflowpay</tspan></text>
