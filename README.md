@@ -4,8 +4,8 @@
 
 ```console
 subhash@dev:~$ git log --oneline --reverse career
-3c9a0f2 init: joined Xflowpay
-7b2e4d1 feat: moved to Instawork
+3c9a0f2 init: joined Instawork
+7b2e4d1 feat: moved to Xflowpay
 a1f3c9e feat: MTS @ NetApp            (HEAD -> main)
 ```
 
