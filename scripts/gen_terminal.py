@@ -51,13 +51,15 @@ SESSION = [
         [("o", "ping  : "), ("h", "x.com/ns237d")],
     ]),
     ("echo $DISCLAIMER", [
-        [("o", "opinions are personal. I still write better code than AI (for now), and I play with AI anyway.")],
+        [("o", "opinions are personal.")],
+        [("o", "I still write better code than AI (for now), and I play with AI anyway.")],
     ]),
 ]
 
 PROMPT = "subhash@dev:~$ "
-W, PAD, TOP, LH, GAP = 900, 20, 58, 21, 8
-CW = 8.45                 # approx monospace char width at 14px
+FS = 16                   # font size (px)
+W, PAD, TOP, LH, GAP = 900, 20, 62, 24, 9
+CW = FS * 0.6035          # approx monospace char width
 TYPE = 0.09               # seconds per typed char
 OUT = 0.14                # seconds between output lines
 PAUSE = 0.9               # pause after output before next command
@@ -70,7 +72,7 @@ for i, (cmd, outs) in enumerate(SESSION):
     full = (len(PROMPT) + len(cmd)) * CW + 30
     pw = len(PROMPT) * CW
     clips.append(
-        f'<clipPath id="c{i}"><rect x="{PAD}" y="{y-16}" height="{LH+2}" width="{full:.0f}" '
+        f'<clipPath id="c{i}"><rect x="{PAD}" y="{y-LH+5}" height="{LH+2}" width="{full:.0f}" '
         f'id="r{i}"/></clipPath>')
     anims.append((f"r{i}", "type", t, dur, len(cmd), pw, full))
     anims.append((f"p{i}", "show", t, 0, 0, 0, 0))
@@ -94,7 +96,7 @@ body.append(
     f'<g id="fin" class="ln"><text x="{PAD}" y="{y}">'
     f'<tspan class="g">subhash@dev</tspan><tspan class="d">:</tspan><tspan class="h">~</tspan>'
     f'<tspan class="d">$ </tspan></text>'
-    f'<rect x="{PAD + len(PROMPT)*CW:.0f}" y="{y-14}" width="9" height="18" fill="#c9d1d9" class="cur"/></g>')
+    f'<rect x="{PAD + len(PROMPT)*CW:.0f}" y="{y-FS+2}" width="{CW+1:.0f}" height="{FS+4}" fill="#c9d1d9" class="cur"/></g>')
 
 anims.append(("fin", "show", t, 0, 0, 0, 0))
 T = t + HOLD
@@ -112,7 +114,7 @@ CSS = chr(10).join(css)
 
 svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
 <style>
-text {{ font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace; white-space: pre; }}
+text {{ font: {FS}px ui-monospace, SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace; white-space: pre; }}
 .c {{ fill: #e6edf3; }} .o {{ fill: #8b949e; }} .h {{ fill: #58a6ff; }} .g {{ fill: #3fb950; }}
 .y {{ fill: #d29922; }} .d {{ fill: #6e7681; }} .m {{ fill: #bc8cff; }}
 .ln {{ opacity: 0; }}
