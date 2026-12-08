@@ -45,6 +45,11 @@ SESSION = [
         [("h", "storage  "), ("o", " : [postgresql, mongodb, mysql]")],
         [("h", "infra    "), ("o", " : [docker, kubernetes, aws, linux]")],
     ]),
+    ("cat ~/whats-next.txt", [
+        [("o", "want  : fast-paced companies, small teams, high ownership")],
+        [("o", "like  : shipping often, close to users, owning things end to end")],
+        [("o", "ping  : "), ("h", "x.com/ns237d")],
+    ]),
     ("echo $DISCLAIMER", [
         [("o", "opinions are personal. I still write better code than AI (for now), and I play with AI anyway.")],
     ]),
@@ -56,45 +61,63 @@ CW = 8.45                 # approx monospace char width at 14px
 TYPE = 0.045              # seconds per typed char
 OUT = 0.07                # seconds between output lines
 PAUSE = 0.45              # pause after output before next command
+HOLD = 6.0                # seconds the finished screen stays before the loop restarts
 
 y, t = TOP, 0.4
-body, clips = [], []
+body, clips, anims = [], [], []  # anims: (id, kind, start, typed_dur, chars, w0, w1)
 for i, (cmd, outs) in enumerate(SESSION):
     dur = round(len(cmd) * TYPE, 2)
     full = (len(PROMPT) + len(cmd)) * CW + 30
     pw = len(PROMPT) * CW
     clips.append(
         f'<clipPath id="c{i}"><rect x="{PAD}" y="{y-16}" height="{LH+2}" width="{full:.0f}" '
-        f'style="--w0:{pw:.0f}px;animation:type {dur}s steps({len(cmd)}) {t:.2f}s both"/></clipPath>')
+        f'id="r{i}"/></clipPath>')
+    anims.append((f"r{i}", "type", t, dur, len(cmd), pw, full))
+    anims.append((f"p{i}", "show", t, 0, 0, 0, 0))
     body.append(
-        f'<text x="{PAD}" y="{y}" clip-path="url(#c{i})" class="ln" style="animation-delay:{t:.2f}s">'
+        f'<text x="{PAD}" y="{y}" clip-path="url(#c{i})" id="p{i}" class="ln">'
         f'<tspan class="g">subhash@dev</tspan><tspan class="d">:</tspan><tspan class="h">~</tspan>'
         f'<tspan class="d">$ </tspan><tspan class="c">{escape(cmd)}</tspan></text>')
     t += dur + 0.25
     for segs in outs:
         y += LH
         spans = "".join(f'<tspan class="{c}">{escape(s)}</tspan>' for c, s in segs)
-        body.append(f'<text x="{PAD}" y="{y}" class="ln" style="animation-delay:{t:.2f}s">{spans}</text>')
+        oid = f"o{len(anims)}"
+        anims.append((oid, "show", t, 0, 0, 0, 0))
+        body.append(f'<text x="{PAD}" y="{y}" id="{oid}" class="ln">{spans}</text>')
         t += OUT
     t += PAUSE
     y += LH + GAP
 
 H = y + 24
 body.append(
-    f'<g class="ln" style="animation-delay:{t:.2f}s"><text x="{PAD}" y="{y}">'
+    f'<g id="fin" class="ln"><text x="{PAD}" y="{y}">'
     f'<tspan class="g">subhash@dev</tspan><tspan class="d">:</tspan><tspan class="h">~</tspan>'
     f'<tspan class="d">$ </tspan></text>'
     f'<rect x="{PAD + len(PROMPT)*CW:.0f}" y="{y-14}" width="9" height="18" fill="#c9d1d9" class="cur"/></g>')
+
+anims.append(("fin", "show", t, 0, 0, 0, 0))
+T = t + HOLD
+pc = lambda x: f"{100 * x / T:.3f}%"
+css = []
+for eid, kind, st, d, n, w0, w1 in anims:
+    if kind == "show":
+        css.append(f"@keyframes k{eid}{{0%,{pc(st)}{{opacity:0}}{pc(st+0.01)},99%{{opacity:1}}100%{{opacity:0}}}}"
+                   f"#{eid}{{animation:k{eid} {T:.2f}s linear infinite}}")
+    else:
+        css.append(f"@keyframes k{eid}{{0%,{pc(st)}{{width:{w0:.0f}px;animation-timing-function:steps({n},end)}}"
+                   f"{pc(st+d)},100%{{width:{w1:.0f}px}}}}"
+                   f"#{eid}{{animation:k{eid} {T:.2f}s linear infinite}}")
+CSS = chr(10).join(css)
 
 svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
 <style>
 text {{ font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace; white-space: pre; }}
 .c {{ fill: #e6edf3; }} .o {{ fill: #8b949e; }} .h {{ fill: #58a6ff; }} .g {{ fill: #3fb950; }}
 .y {{ fill: #d29922; }} .d {{ fill: #6e7681; }} .m {{ fill: #bc8cff; }}
-.ln {{ opacity: 0; animation: show .01s forwards; }}
+.ln {{ opacity: 0; }}
 .cur {{ animation: blink 1s step-end infinite; }}
-@keyframes show {{ to {{ opacity: 1; }} }}
-@keyframes type {{ from {{ width: var(--w0); }} }}
+{CSS}
 @keyframes blink {{ 50% {{ opacity: 0; }} }}
 </style>
 <rect width="{W}" height="{H}" rx="10" fill="#0d1117"/>
@@ -108,4 +131,4 @@ text {{ font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, "DejaVu Sans M
 </svg>
 '''
 Path(__file__).resolve().parent.parent.joinpath("assets/terminal.svg").write_text(svg)
-print(f"wrote assets/terminal.svg ({W}x{H}, ~{t:.1f}s animation)")
+print(f"wrote assets/terminal.svg ({W}x{H}, {T:.1f}s loop)")
